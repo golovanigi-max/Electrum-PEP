@@ -256,5 +256,7 @@
   "Frozen": "අගුළු දමා ඇත",
   "Add recipient": "ලබන්නෙකු එක් කරන්න",
   "Remove recipient": "ලබන්නා ඉවත් කරන්න",
-  "Enter between 1 and 100 recipients.": "ලබන්නන් 1 සිට 100 දක්වා ඇතුළත් කරන්න."
+  "Enter between 1 and 100 recipients.": "ලබන්නන් 1 සිට 100 දක්වා ඇතුළත් කරන්න.",
+  "Search history…": "ඉතිහාසය සොයන්න…",
+  "Export CSV…": "CSV නිර්යාත කරන්න…"
 }

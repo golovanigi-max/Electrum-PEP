@@ -256,5 +256,7 @@
   "Frozen": "ফ্রিজ করা",
   "Add recipient": "প্রাপক যোগ করুন",
   "Remove recipient": "প্রাপক সরান",
-  "Enter between 1 and 100 recipients.": "১ থেকে ১০০ জন প্রাপক লিখুন।"
+  "Enter between 1 and 100 recipients.": "১ থেকে ১০০ জন প্রাপক লিখুন।",
+  "Search history…": "ইতিহাসে অনুসন্ধান…",
+  "Export CSV…": "CSV রপ্তানি…"
 }

@@ -256,5 +256,7 @@
   "Frozen": "Đã đóng băng",
   "Add recipient": "Thêm người nhận",
   "Remove recipient": "Xóa người nhận",
-  "Enter between 1 and 100 recipients.": "Nhập từ 1 đến 100 người nhận."
+  "Enter between 1 and 100 recipients.": "Nhập từ 1 đến 100 người nhận.",
+  "Search history…": "Tìm trong lịch sử…",
+  "Export CSV…": "Xuất CSV…"
 }

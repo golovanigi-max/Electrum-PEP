@@ -256,5 +256,7 @@
   "Frozen": "Congelada",
   "Add recipient": "Afegeix un destinatari",
   "Remove recipient": "Elimina el destinatari",
-  "Enter between 1 and 100 recipients.": "Introduïu entre 1 i 100 destinataris."
+  "Enter between 1 and 100 recipients.": "Introduïu entre 1 i 100 destinataris.",
+  "Search history…": "Cerca a l’historial…",
+  "Export CSV…": "Exporta CSV…"
 }

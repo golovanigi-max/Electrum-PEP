@@ -256,5 +256,7 @@
   "Frozen": "Külmutatud",
   "Add recipient": "Lisa saaja",
   "Remove recipient": "Eemalda saaja",
-  "Enter between 1 and 100 recipients.": "Sisestage 1 kuni 100 saajat."
+  "Enter between 1 and 100 recipients.": "Sisestage 1 kuni 100 saajat.",
+  "Search history…": "Otsi ajaloost…",
+  "Export CSV…": "Ekspordi CSV…"
 }

@@ -256,5 +256,7 @@
   "Frozen": "Тоңдурулган",
   "Add recipient": "Алуучуну кошуу",
   "Remove recipient": "Алуучуну алып салуу",
-  "Enter between 1 and 100 recipients.": "1ден 100гө чейин алуучу киргизиңиз."
+  "Enter between 1 and 100 recipients.": "1ден 100гө чейин алуучу киргизиңиз.",
+  "Search history…": "Тарыхтан издөө…",
+  "Export CSV…": "CSV экспорттоо…"
 }

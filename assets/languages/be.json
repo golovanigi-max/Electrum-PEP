@@ -256,5 +256,7 @@
   "Frozen": "Замарожана",
   "Add recipient": "Дадаць атрымальніка",
   "Remove recipient": "Выдаліць атрымальніка",
-  "Enter between 1 and 100 recipients.": "Увядзіце ад 1 да 100 атрымальнікаў."
+  "Enter between 1 and 100 recipients.": "Увядзіце ад 1 да 100 атрымальнікаў.",
+  "Search history…": "Пошук у гісторыі…",
+  "Export CSV…": "Экспарт CSV…"
 }

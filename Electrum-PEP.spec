@@ -65,7 +65,7 @@ exe = EXE(
     [],
     name='Electrum-PEP',
     version=file_info('Electrum-PEP.exe', 'Electrum-PEP wallet for Pepecoin'),
-    icon='.venv/Lib/site-packages/electrum/gui/icons/electrum.ico',
+    icon=str(Path(SPECPATH) / 'assets/pepecoin.ico'),
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,
@@ -84,7 +84,7 @@ portable = EXE(
     pyz, [entry for entry in a.scripts if entry[0] != 'pep_qt'],
     a.binaries, a.datas, [], name=portable_name,
     version=file_info(portable_name + '.exe', 'Electrum-PEP portable wallet for Pepecoin'),
-    icon='.venv/Lib/site-packages/electrum/gui/icons/electrum.ico',
+    icon=str(Path(SPECPATH) / 'assets/pepecoin.ico'),
     console=False, upx=True,
 )
 

@@ -256,5 +256,7 @@
   "Frozen": "Սառեցված",
   "Add recipient": "Ավելացնել ստացող",
   "Remove recipient": "Հեռացնել ստացողին",
-  "Enter between 1 and 100 recipients.": "Մուտքագրեք 1-ից 100 ստացող։"
+  "Enter between 1 and 100 recipients.": "Մուտքագրեք 1-ից 100 ստացող։",
+  "Search history…": "Որոնել պատմության մեջ…",
+  "Export CSV…": "Արտահանել CSV…"
 }

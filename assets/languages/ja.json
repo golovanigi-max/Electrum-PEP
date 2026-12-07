@@ -256,5 +256,7 @@
   "Frozen": "凍結",
   "Add recipient": "受取人を追加",
   "Remove recipient": "受取人を削除",
-  "Enter between 1 and 100 recipients.": "受取人を1～100件入力してください。"
+  "Enter between 1 and 100 recipients.": "受取人を1～100件入力してください。",
+  "Search history…": "履歴を検索…",
+  "Export CSV…": "CSVをエクスポート…"
 }

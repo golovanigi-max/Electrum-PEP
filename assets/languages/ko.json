@@ -256,5 +256,7 @@
   "Frozen": "동결",
   "Add recipient": "수신인 추가",
   "Remove recipient": "수신인 삭제",
-  "Enter between 1 and 100 recipients.": "수신인을 1~100명 입력하세요."
+  "Enter between 1 and 100 recipients.": "수신인을 1~100명 입력하세요.",
+  "Search history…": "기록 검색…",
+  "Export CSV…": "CSV 내보내기…"
 }

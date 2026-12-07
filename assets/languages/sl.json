@@ -256,5 +256,7 @@
   "Frozen": "Zamrznjeno",
   "Add recipient": "Dodaj prejemnika",
   "Remove recipient": "Odstrani prejemnika",
-  "Enter between 1 and 100 recipients.": "Vnesite od 1 do 100 prejemnikov."
+  "Enter between 1 and 100 recipients.": "Vnesite od 1 do 100 prejemnikov.",
+  "Search history…": "Išči po zgodovini…",
+  "Export CSV…": "Izvozi CSV…"
 }

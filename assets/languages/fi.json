@@ -256,5 +256,7 @@
   "Frozen": "Jäädytetty",
   "Add recipient": "Lisää vastaanottaja",
   "Remove recipient": "Poista vastaanottaja",
-  "Enter between 1 and 100 recipients.": "Syötä 1–100 vastaanottajaa."
+  "Enter between 1 and 100 recipients.": "Syötä 1–100 vastaanottajaa.",
+  "Search history…": "Hae historiasta…",
+  "Export CSV…": "Vie CSV…"
 }

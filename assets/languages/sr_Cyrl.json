@@ -256,5 +256,7 @@
   "Frozen": "Замрзнуто",
   "Add recipient": "Додај примаоца",
   "Remove recipient": "Уклони примаоца",
-  "Enter between 1 and 100 recipients.": "Унесите од 1 до 100 прималаца."
+  "Enter between 1 and 100 recipients.": "Унесите од 1 до 100 прималаца.",
+  "Search history…": "Претражи историју…",
+  "Export CSV…": "Извези CSV…"
 }

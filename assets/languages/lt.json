@@ -256,5 +256,7 @@
   "Frozen": "Užšaldyta",
   "Add recipient": "Pridėti gavėją",
   "Remove recipient": "Pašalinti gavėją",
-  "Enter between 1 and 100 recipients.": "Įveskite nuo 1 iki 100 gavėjų."
+  "Enter between 1 and 100 recipients.": "Įveskite nuo 1 iki 100 gavėjų.",
+  "Search history…": "Ieškoti istorijoje…",
+  "Export CSV…": "Eksportuoti CSV…"
 }

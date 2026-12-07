@@ -256,5 +256,7 @@
   "Frozen": "फ़्रीज़ किया गया",
   "Add recipient": "प्राप्तकर्ता जोड़ें",
   "Remove recipient": "प्राप्तकर्ता हटाएँ",
-  "Enter between 1 and 100 recipients.": "1 से 100 प्राप्तकर्ता दर्ज करें।"
+  "Enter between 1 and 100 recipients.": "1 से 100 प्राप्तकर्ता दर्ज करें।",
+  "Search history…": "इतिहास में खोजें…",
+  "Export CSV…": "CSV निर्यात करें…"
 }

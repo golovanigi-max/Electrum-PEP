@@ -256,5 +256,7 @@
   "Frozen": "Congelata",
   "Add recipient": "Aggiungi destinatario",
   "Remove recipient": "Rimuovi destinatario",
-  "Enter between 1 and 100 recipients.": "Inserisci da 1 a 100 destinatari."
+  "Enter between 1 and 100 recipients.": "Inserisci da 1 a 100 destinatari.",
+  "Search history…": "Cerca nella cronologia…",
+  "Export CSV…": "Esporta CSV…"
 }

@@ -256,5 +256,7 @@
   "Frozen": "Eingefroren",
   "Add recipient": "Empfänger hinzufügen",
   "Remove recipient": "Empfänger entfernen",
-  "Enter between 1 and 100 recipients.": "Geben Sie zwischen 1 und 100 Empfänger ein."
+  "Enter between 1 and 100 recipients.": "Geben Sie zwischen 1 und 100 Empfänger ein.",
+  "Search history…": "Verlauf durchsuchen…",
+  "Export CSV…": "CSV exportieren…"
 }

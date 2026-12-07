@@ -256,5 +256,7 @@
   "Frozen": "Zamrznuto",
   "Add recipient": "Dodaj primaoca",
   "Remove recipient": "Ukloni primaoca",
-  "Enter between 1 and 100 recipients.": "Unesite od 1 do 100 primalaca."
+  "Enter between 1 and 100 recipients.": "Unesite od 1 do 100 primalaca.",
+  "Search history…": "Pretraži istoriju…",
+  "Export CSV…": "Izvezi CSV…"
 }

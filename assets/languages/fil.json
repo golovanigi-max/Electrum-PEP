@@ -256,5 +256,7 @@
   "Frozen": "Naka-freeze",
   "Add recipient": "Magdagdag ng tatanggap",
   "Remove recipient": "Alisin ang tatanggap",
-  "Enter between 1 and 100 recipients.": "Maglagay ng 1 hanggang 100 tatanggap."
+  "Enter between 1 and 100 recipients.": "Maglagay ng 1 hanggang 100 tatanggap.",
+  "Search history…": "Maghanap sa kasaysayan…",
+  "Export CSV…": "I-export ang CSV…"
 }

@@ -256,5 +256,7 @@
   "Frozen": "مجمّد",
   "Add recipient": "إضافة مستلم",
   "Remove recipient": "إزالة المستلم",
-  "Enter between 1 and 100 recipients.": "أدخل من مستلم واحد إلى 100 مستلم."
+  "Enter between 1 and 100 recipients.": "أدخل من مستلم واحد إلى 100 مستلم.",
+  "Search history…": "البحث في السجل…",
+  "Export CSV…": "تصدير CSV…"
 }

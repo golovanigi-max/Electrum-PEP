@@ -256,5 +256,7 @@
   "Frozen": "Fryst",
   "Add recipient": "Bæta við viðtakanda",
   "Remove recipient": "Fjarlægja viðtakanda",
-  "Enter between 1 and 100 recipients.": "Sláðu inn 1 til 100 viðtakendur."
+  "Enter between 1 and 100 recipients.": "Sláðu inn 1 til 100 viðtakendur.",
+  "Search history…": "Leita í ferli…",
+  "Export CSV…": "Flytja út CSV…"
 }

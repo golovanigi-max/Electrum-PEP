@@ -256,5 +256,7 @@
   "Frozen": "Frostigita",
   "Add recipient": "Aldoni ricevanton",
   "Remove recipient": "Forigi ricevanton",
-  "Enter between 1 and 100 recipients.": "Enigu inter 1 kaj 100 ricevantojn."
+  "Enter between 1 and 100 recipients.": "Enigu inter 1 kaj 100 ricevantojn.",
+  "Search history…": "Serĉi en historio…",
+  "Export CSV…": "Eksporti CSV…"
 }

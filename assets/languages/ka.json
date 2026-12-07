@@ -256,5 +256,7 @@
   "Frozen": "გაყინული",
   "Add recipient": "მიმღების დამატება",
   "Remove recipient": "მიმღების წაშლა",
-  "Enter between 1 and 100 recipients.": "შეიყვანეთ 1-დან 100-მდე მიმღები."
+  "Enter between 1 and 100 recipients.": "შეიყვანეთ 1-დან 100-მდე მიმღები.",
+  "Search history…": "ისტორიაში ძიება…",
+  "Export CSV…": "CSV-ის ექსპორტი…"
 }

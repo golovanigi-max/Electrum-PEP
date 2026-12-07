@@ -256,5 +256,7 @@
   "Frozen": "ระงับการใช้",
   "Add recipient": "เพิ่มผู้รับ",
   "Remove recipient": "ลบผู้รับ",
-  "Enter between 1 and 100 recipients.": "ระบุผู้รับตั้งแต่ 1 ถึง 100 ราย"
+  "Enter between 1 and 100 recipients.": "ระบุผู้รับตั้งแต่ 1 ถึง 100 ราย",
+  "Search history…": "ค้นหาประวัติ…",
+  "Export CSV…": "ส่งออก CSV…"
 }

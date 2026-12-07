@@ -256,5 +256,7 @@
   "Frozen": "已凍結",
   "Add recipient": "新增收款人",
   "Remove recipient": "移除收款人",
-  "Enter between 1 and 100 recipients.": "請輸入1至100位收款人。"
+  "Enter between 1 and 100 recipients.": "請輸入1至100位收款人。",
+  "Search history…": "搜尋歷史記錄…",
+  "Export CSV…": "匯出 CSV…"
 }

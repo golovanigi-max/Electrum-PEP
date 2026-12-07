@@ -256,5 +256,7 @@
   "Frozen": "Bevroren",
   "Add recipient": "Ontvanger toevoegen",
   "Remove recipient": "Ontvanger verwijderen",
-  "Enter between 1 and 100 recipients.": "Voer 1 tot 100 ontvangers in."
+  "Enter between 1 and 100 recipients.": "Voer 1 tot 100 ontvangers in.",
+  "Search history…": "Geschiedenis doorzoeken…",
+  "Export CSV…": "CSV exporteren…"
 }

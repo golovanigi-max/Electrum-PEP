@@ -256,5 +256,7 @@
   "Frozen": "مسدودشده",
   "Add recipient": "افزودن گیرنده",
   "Remove recipient": "حذف گیرنده",
-  "Enter between 1 and 100 recipients.": "بین ۱ تا ۱۰۰ گیرنده وارد کنید."
+  "Enter between 1 and 100 recipients.": "بین ۱ تا ۱۰۰ گیرنده وارد کنید.",
+  "Search history…": "جستجو در تاریخچه…",
+  "Export CSV…": "خروجی CSV…"
 }

@@ -256,5 +256,7 @@
   "Frozen": "Iesaldēts",
   "Add recipient": "Pievienot saņēmēju",
   "Remove recipient": "Noņemt saņēmēju",
-  "Enter between 1 and 100 recipients.": "Ievadiet no 1 līdz 100 saņēmējiem."
+  "Enter between 1 and 100 recipients.": "Ievadiet no 1 līdz 100 saņēmējiem.",
+  "Search history…": "Meklēt vēsturē…",
+  "Export CSV…": "Eksportēt CSV…"
 }

@@ -256,5 +256,7 @@
   "Frozen": "Zmrazené",
   "Add recipient": "Pridať príjemcu",
   "Remove recipient": "Odstrániť príjemcu",
-  "Enter between 1 and 100 recipients.": "Zadajte 1 až 100 príjemcov."
+  "Enter between 1 and 100 recipients.": "Zadajte 1 až 100 príjemcov.",
+  "Search history…": "Hľadať v histórii…",
+  "Export CSV…": "Exportovať CSV…"
 }

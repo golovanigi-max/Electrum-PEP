@@ -256,5 +256,7 @@
   "Frozen": "Înghețată",
   "Add recipient": "Adaugă destinatar",
   "Remove recipient": "Elimină destinatarul",
-  "Enter between 1 and 100 recipients.": "Introduceți între 1 și 100 de destinatari."
+  "Enter between 1 and 100 recipients.": "Introduceți între 1 și 100 de destinatari.",
+  "Search history…": "Caută în istoric…",
+  "Export CSV…": "Exportă CSV…"
 }

@@ -256,5 +256,7 @@
   "Frozen": "முடக்கப்பட்டது",
   "Add recipient": "பெறுநரைச் சேர்",
   "Remove recipient": "பெறுநரை நீக்கு",
-  "Enter between 1 and 100 recipients.": "1 முதல் 100 பெறுநர்களை உள்ளிடவும்."
+  "Enter between 1 and 100 recipients.": "1 முதல் 100 பெறுநர்களை உள்ளிடவும்.",
+  "Search history…": "வரலாற்றில் தேடு…",
+  "Export CSV…": "CSV ஏற்றுமதி…"
 }

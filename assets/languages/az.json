@@ -256,5 +256,7 @@
   "Frozen": "Dondurulmuş",
   "Add recipient": "Alıcı əlavə et",
   "Remove recipient": "Alıcını sil",
-  "Enter between 1 and 100 recipients.": "1 ilə 100 arasında alıcı daxil edin."
+  "Enter between 1 and 100 recipients.": "1 ilə 100 arasında alıcı daxil edin.",
+  "Search history…": "Tarixçədə axtar…",
+  "Export CSV…": "CSV ixrac et…"
 }

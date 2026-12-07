@@ -256,5 +256,7 @@
   "Frozen": "Frosset",
   "Add recipient": "Tilføj modtager",
   "Remove recipient": "Fjern modtager",
-  "Enter between 1 and 100 recipients.": "Angiv mellem 1 og 100 modtagere."
+  "Enter between 1 and 100 recipients.": "Angiv mellem 1 og 100 modtagere.",
+  "Search history…": "Søg i historik…",
+  "Export CSV…": "Eksportér CSV…"
 }

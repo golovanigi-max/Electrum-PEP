@@ -256,5 +256,7 @@
   "Frozen": "Dibekukan",
   "Add recipient": "Tambah penerima",
   "Remove recipient": "Buang penerima",
-  "Enter between 1 and 100 recipients.": "Masukkan antara 1 hingga 100 penerima."
+  "Enter between 1 and 100 recipients.": "Masukkan antara 1 hingga 100 penerima.",
+  "Search history…": "Cari sejarah…",
+  "Export CSV…": "Eksport CSV…"
 }

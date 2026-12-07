@@ -256,5 +256,7 @@
   "Frozen": "Παγωμένο",
   "Add recipient": "Προσθήκη παραλήπτη",
   "Remove recipient": "Αφαίρεση παραλήπτη",
-  "Enter between 1 and 100 recipients.": "Εισαγάγετε από 1 έως 100 παραλήπτες."
+  "Enter between 1 and 100 recipients.": "Εισαγάγετε από 1 έως 100 παραλήπτες.",
+  "Search history…": "Αναζήτηση στο ιστορικό…",
+  "Export CSV…": "Εξαγωγή CSV…"
 }

@@ -256,5 +256,7 @@
   "Frozen": "Замразено",
   "Add recipient": "Добавяне на получател",
   "Remove recipient": "Премахване на получател",
-  "Enter between 1 and 100 recipients.": "Въведете между 1 и 100 получатели."
+  "Enter between 1 and 100 recipients.": "Въведете между 1 и 100 получатели.",
+  "Search history…": "Търсене в историята…",
+  "Export CSV…": "Експорт в CSV…"
 }

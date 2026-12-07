@@ -256,5 +256,7 @@
   "Frozen": "Befagyasztva",
   "Add recipient": "Címzett hozzáadása",
   "Remove recipient": "Címzett eltávolítása",
-  "Enter between 1 and 100 recipients.": "Adjon meg 1–100 címzettet."
+  "Enter between 1 and 100 recipients.": "Adjon meg 1–100 címzettet.",
+  "Search history…": "Keresés az előzményekben…",
+  "Export CSV…": "CSV exportálása…"
 }

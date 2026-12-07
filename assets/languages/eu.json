@@ -256,5 +256,7 @@
   "Frozen": "Izoztuta",
   "Add recipient": "Gehitu hartzailea",
   "Remove recipient": "Kendu hartzailea",
-  "Enter between 1 and 100 recipients.": "Sartu 1 eta 100 hartzaile artean."
+  "Enter between 1 and 100 recipients.": "Sartu 1 eta 100 hartzaile artean.",
+  "Search history…": "Bilatu historian…",
+  "Export CSV…": "Esportatu CSV…"
 }

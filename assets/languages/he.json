@@ -256,5 +256,7 @@
   "Frozen": "מוקפא",
   "Add recipient": "הוספת נמען",
   "Remove recipient": "הסרת נמען",
-  "Enter between 1 and 100 recipients.": "יש להזין בין 1 ל־100 נמענים."
+  "Enter between 1 and 100 recipients.": "יש להזין בין 1 ל־100 נמענים.",
+  "Search history…": "חיפוש בהיסטוריה…",
+  "Export CSV…": "ייצוא CSV…"
 }

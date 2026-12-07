@@ -256,5 +256,7 @@
   "Frozen": "Frose",
   "Add recipient": "Legg til mottakar",
   "Remove recipient": "Fjern mottakar",
-  "Enter between 1 and 100 recipients.": "Oppgje mellom 1 og 100 mottakarar."
+  "Enter between 1 and 100 recipients.": "Oppgje mellom 1 og 100 mottakarar.",
+  "Search history…": "Søk i historikk…",
+  "Export CSV…": "Eksporter CSV…"
 }
