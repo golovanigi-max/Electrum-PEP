@@ -58,3 +58,8 @@ The History tab now has a case-insensitive search field for transaction IDs, des
 Export does not include recovery phrases or private keys. Descriptions beginning with spreadsheet formula characters are escaped. A failed write leaves an existing destination file intact. Search and export work locally and do not send data to another service. The new controls follow the existing system-language selection.
 
 Windows appearance: coin-specific icons in both EXEs and a matching installer sidebar. Qt controls use complete light/dark palettes following the system theme. Send and receive forms grow with the window and wrap long labels.
+
+
+## Fork Notes
+
+Personal fork for tracking Electrum-PEP releases and documentation updates.
